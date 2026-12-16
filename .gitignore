@@ -1,0 +1,6 @@
+# RStudio session state. These are machine-local and should never be committed.
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user

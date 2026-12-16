@@ -10,8 +10,8 @@ The thesis asks whether this historical connectivity between páramo fragments i
 
 ## What is in this repository
 
-- `index.Rmd` — the full narrative summary, rendered as an HTML site. It covers the methodology end to end: paleoclimatic reconstruction of páramo boundaries, movement-cost rasters built from a DEM, connectivity metrics (least-cost distance and current flow) computed in Graphab, a historical-connectivity algorithm that weights those metrics by the duration of each configuration across the phylogeny, and a Generalized Dissimilarity Model (GDM) relating historical connectivity to evolutionary divergence.
-- `_site.yml`, `about.Rmd`, `Summary.Rproj` — site scaffolding.
+- `index.Rmd`: the full narrative summary, rendered as an HTML site. It covers the methodology end to end: paleoclimatic reconstruction of páramo boundaries, movement-cost rasters built from a DEM, connectivity metrics (least-cost distance and current flow) computed in Graphab, a historical-connectivity algorithm that weights those metrics by the duration of each configuration across the phylogeny, and a Generalized Dissimilarity Model (GDM) relating historical connectivity to evolutionary divergence.
+- `_site.yml`, `about.Rmd`, `Summary.Rproj`, site scaffolding.
 - Rendered site: https://innerhaze.github.io/paramo-thesis-summary/
 
 Each methodological section in the write-up links to the specific repository that holds the code for that step:
@@ -29,7 +29,7 @@ Historical connectivity is a significant explanatory variable for evolutionary d
 
 - Species occurrence data are present-day. Connectivity between lineages at older time points is computed using current patches, which may not be where the lineage lived at the time.
 - When several species occupy the same patch, Graphab treats the patch as a single unit, which complicates species-pair measurements inside dense regions.
-- Phylogenies cannot be analysed deeper than ~2.2 million years, the maximum covered by the paleoclimatic model used.
+- Phylogenies cannot be analyzed deeper than ~2.2 million years, the maximum covered by the paleoclimatic model used.
 
 ## References
 
